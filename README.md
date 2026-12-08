@@ -2,7 +2,7 @@
 
 - Voron V2.4
 - Doomcube + additional diagonal bracing
-- Aluminium lightweight X beam
+- CARBONara lightweight X beam
 - A4T: [A]nother [4]010 [T]oolhead
 - E3D Revo 60W ObXidian High Flow Nozzle
 - Sherpa Mini-Extruder
