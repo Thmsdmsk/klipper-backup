@@ -5,7 +5,7 @@
   },
   "brightness": 100,
   "completion_alert": 0,
-  "config_version": 34,
+  "config_version": 36,
   "dark_mode": true,
   "display": {
     "animations_enabled": true,
@@ -16,9 +16,9 @@
     "gcode_render_mode": 2,
     "glass_probe": {
       "board": "drm/4c/100bm/800x480/32bpp",
-      "frame_ms": 17.423662,
+      "frame_ms": 6.908468,
       "passed": false,
-      "version": "1.1.0-rc.4 (a294f77)"
+      "version": "1.1.4 (fc308b7)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -109,121 +109,115 @@
         "window": 1
       },
       {
-        "heating": 69,
+        "heating": 58,
         "phases": {
-          "BED_MESH": 80,
-          "HOMING": 32,
+          "BED_MESH": 72,
           "QGL": 10
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794152742,
-        "total": 191,
-        "window": 1
-      },
-      {
-        "heating": 66,
-        "phases": {
-          "BED_MESH": 127,
-          "QGL": 8
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794153547,
-        "total": 200,
-        "window": 1
-      },
-      {
-        "heating": 49,
-        "phases": {
-          "BED_MESH": 129,
-          "HOMING": 41,
-          "QGL": 10
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794154775,
-        "total": 238,
-        "window": 1
-      },
-      {
-        "heating": 89,
-        "phases": {
-          "BED_MESH": 83,
-          "HOMING": 17,
-          "QGL": 9
         },
         "skipped": [],
         "temp_bucket": 2,
-        "timestamp": 1794157360,
-        "total": 218,
+        "timestamp": 1796477199,
+        "total": 163,
         "window": 1
       },
       {
-        "heating": 54,
+        "heating": 44,
         "phases": {
-          "BED_MESH": 43,
-          "QGL": 25
+          "BED_MESH": 49,
+          "QGL": 8
         },
         "temp_bucket": 2,
-        "timestamp": 1794159651,
+        "timestamp": 1796484939,
+        "total": 119,
+        "window": 1
+      },
+      {
+        "heating": 39,
+        "phases": {
+          "BED_MESH": 69,
+          "QGL": 10
+        },
+        "skipped": [],
+        "temp_bucket": 2,
+        "timestamp": 1796486809,
         "total": 133,
+        "window": 1
+      },
+      {
+        "heating": 39,
+        "phases": {
+          "BED_MESH": 73,
+          "QGL": 8
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796495189,
+        "total": 144,
+        "window": 1
+      },
+      {
+        "heating": 37,
+        "phases": {
+          "BED_MESH": 92,
+          "QGL": 8
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796553744,
+        "total": 161,
+        "window": 1
+      },
+      {
+        "heating": 38,
+        "phases": {
+          "BED_MESH": 85,
+          "QGL": 10
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796638985,
+        "total": 207,
         "window": 1
       },
       {
         "heating": 40,
         "phases": {
-          "BED_MESH": 77,
-          "HOMING": 34,
-          "QGL": 10
+          "BED_MESH": 51,
+          "QGL": 24
         },
         "temp_bucket": 2,
-        "timestamp": 1794250351,
-        "total": 195,
+        "timestamp": 1796745274,
+        "total": 140,
         "window": 1
       },
       {
-        "heating": 37,
+        "heating": 53,
         "phases": {
-          "BED_MESH": 70,
-          "QGL": 10
+          "BED_MESH": 51,
+          "QGL": 36
         },
-        "skipped": [],
         "temp_bucket": 2,
-        "timestamp": 1794251328,
-        "total": 138,
+        "timestamp": 1796817309,
+        "total": 164,
         "window": 1
       },
       {
-        "heating": 37,
+        "heating": 52,
         "phases": {
-          "BED_MESH": 79,
-          "HOMING": 36,
-          "QGL": 10
+          "BED_MESH": 103,
+          "QGL": 8
         },
         "temp_bucket": 2,
-        "timestamp": 1794310883,
-        "total": 196,
+        "timestamp": 1796822596,
+        "total": 186,
         "window": 1
       },
       {
-        "heating": 37,
+        "heating": 54,
         "phases": {
-          "BED_MESH": 65,
-          "HOMING": 38,
-          "QGL": 11
+          "BED_MESH": 59,
+          "QGL": 8
         },
         "temp_bucket": 2,
-        "timestamp": 1794328389,
-        "total": 183,
-        "window": 1
-      },
-      {
-        "heating": 51,
-        "phases": {
-          "BED_MESH": 21,
-          "QGL": 25
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794922251,
-        "total": 122,
+        "timestamp": 1796915285,
+        "total": 143,
         "window": 1
       }
     ]
@@ -234,8 +228,11 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"300mm_printed_parts_PC-CF_1h27m.gcode\",\"job_id\":\"00002F\",\"object_height\":31.0,\"start_time\":1794922129.4260375}",
-        "outlines": "{\"filename\":\"300mm_printed_parts_PC-CF_1h27m.gcode\",\"objects\":[[[124.8,159.2],[131.8,159.2],[131.8,175.2],[124.8,175.2],[124.8,159.2]],[[132.8,176.2],[139.8,176.2],[139.8,192.2],[132.8,192.2],[132.8,176.2]],[[132.8,159.2],[139.8,159.2],[139.8,175.2],[132.8,175.2],[132.8,159.2]],[[140.8,176.2],[147.8,176.2],[147.8,192.2],[140.8,192.2],[140.8,176.2]],[[140.8,159.2],[147.8,159.2],[147.8,175.2],[140.8,175.2],[140.8,159.2]],[[148.8,176.2],[155.8,176.2],[155.8,192.2],[148.8,192.2],[148.8,176.2]],[[148.8,159.2],[155.8,159.2],[155.8,175.2],[148.8,175.2],[148.8,159.2]],[[156.8,176.2],[163.8,176.2],[163.8,192.2],[156.8,192.2],[156.8,176.2]],[[156.8,159.2],[163.8,159.2],[163.8,175.2],[156.8,175.2],[156.8,159.2]],[[107.8,160.2],[108.8,159.2],[122.8,159.2],[123.8,160.2],[123.8,174.2],[122.8,175.2],[108.8,175.2],[107.8,174.2],[107.8,160.2]],[[164.8,176.2],[171.8,176.2],[171.8,192.2],[164.8,192.2],[164.8,176.2]],[[164.8,159.2],[171.8,159.2],[171.8,175.2],[164.8,175.2],[164.8,159.2]],[[124.8,176.2],[131.8,176.2],[131.8,192.2],[124.8,192.2],[124.8,176.2]],[[107.8,177.2],[108.8,176.2],[122.8,176.2],[123.8,177.2],[123.8,191.2],[122.8,192.2],[108.8,192.2],[107.8,191.2],[107.8,177.2]]]}"
+        "last_occupied": "{\"filename\":\"pi5-case-base_PC-CF_38m1s.gcode\",\"job_id\":\"000047\",\"object_height\":8.4,\"start_time\":1796915141.2173896}",
+        "outlines": "{\"filename\":\"pi5-case-base_PC-CF_38m1s.gcode\",\"objects\":[[[151.0,108.2],[151.2,107.2],[151.9,106.1],[152.7,105.5],[154.0,105.2],[208.6,105.2],[209.9,105.5],[210.7,106.1],[211.1,106.6],[211.4,107.2],[211.6,108.2],[211.6,191.8],[211.3,193.1],[210.9,193.7],[210.2,194.3],[209.3,194.7],[208.6,194.8],[154.0,194.8],[152.7,194.5],[151.9,193.9],[151.5,193.4],[151.2,192.8],[151.0,191.8],[151.0,108.2]],[[88.4,108.2],[88.6,107.2],[89.3,106.1],[90.1,105.5],[91.4,105.2],[146.0,105.2],[147.3,105.5],[148.1,106.1],[148.5,106.6],[148.8,107.2],[149.0,108.2],[149.0,191.8],[148.7,193.1],[148.3,193.7],[147.6,194.3],[146.7,194.7],[146.0,194.8],[91.4,194.8],[90.1,194.5],[89.3,193.9],[88.9,193.4],[88.6,192.8],[88.4,191.8],[88.4,108.2]]]}"
+      },
+      "belt_tension": {
+        "layout": 1
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -301,6 +298,7 @@
             "led Chamber"
           ],
           "sensors": [
+            "temperature_sensor beacon_coil",
             "tmc5160 stepper_y",
             "tmc5160 stepper_x",
             "tmc5160 stepper_y1",
@@ -309,13 +307,12 @@
             "tmc5160 stepper_z1",
             "tmc5160 stepper_z2",
             "tmc5160 stepper_z3",
-            "temperature_sensor beacon_coil",
             "temperature_sensor Chamber",
             "temperature_sensor Raspberry_Pi_4",
             "temperature_sensor BTT_KRAKEN",
             "temperature_sensor BTT_EBB36"
           ],
-          "timestamp": "2026-11-19T20:04:07Z"
+          "timestamp": "2026-12-17T17:40:31Z"
         },
         "optional": []
       },
@@ -455,20 +452,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 26.149722222233088
+            "used_h": 49.522222222087365
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 26.149722222233088
+            "used_h": 49.522222222087365
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 26.149722222233088
+            "used_h": 49.522222222087365
           }
         },
-        "total_h": 26.149722222233088
+        "total_h": 49.522222222087365
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -523,7 +520,7 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 0,
+                  "col": 2,
                   "colspan": 2,
                   "enabled": true,
                   "id": "macros",
@@ -550,12 +547,12 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 4,
-                  "colspan": 2,
+                  "col": 3,
+                  "colspan": 3,
                   "enabled": true,
                   "id": "motion",
-                  "row": 3,
-                  "rowspan": 2
+                  "row": 2,
+                  "rowspan": 3
                 },
                 {
                   "col": -1,
@@ -826,7 +823,7 @@
                   "rowspan": 3
                 },
                 {
-                  "col": 2,
+                  "col": 0,
                   "colspan": 2,
                   "enabled": true,
                   "id": "gcode_console",
@@ -834,16 +831,17 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 2,
+                  "col": 6,
                   "colspan": 2,
                   "config": {
-                    "color": 15022389,
-                    "icon": "flash",
-                    "macro": "SYNC_MOTOR"
+                    "color": 16771899,
+                    "icon": "refresh",
+                    "macro": "SYNC_MOTOR",
+                    "require_confirmation": false
                   },
                   "enabled": true,
                   "id": "favorite_macro:1",
-                  "row": 3,
+                  "row": 0,
                   "rowspan": 2
                 }
               ]
@@ -889,10 +887,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.3723844587802887
+        "heat_rate": 0.3751523494720459
       },
       "heater_bed": {
-        "heat_rate": 7.09204626083374
+        "heat_rate": 4.271329402923584
       }
     }
   },
@@ -909,8 +907,8 @@
   },
   "ui_sounds_enabled": true,
   "update": {
-    "channel": 1,
-    "dismissed_version": "1.1.0-rc.2",
+    "channel": 0,
+    "dismissed_version": "1.1.2",
     "moonraker_channel": "beta"
   },
   "wifi_expected": true,

@@ -1,0 +1,12 @@
+{
+  "config": "/home/thomas/printer_data/config/printer.cfg",
+  "pid": 3566,
+  "previous_pid": 744,
+  "repo": "/home/thomas/klipper",
+  "restart_attempted": true,
+  "service": "klipper.service",
+  "start_time": "41578",
+  "status": "restarted",
+  "updated_utc": "2026-12-04T16:28:52.269639+00:00",
+  "version": 1
+}

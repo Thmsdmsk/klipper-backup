@@ -1,0 +1,13 @@
+{
+  "branch": "main",
+  "commit": "2965d0d2236cbdbd2811acef464fe18086aeaccd",
+  "instance": "5e8fa41586242fc0",
+  "managed_repo": "/home/thomas/accel_homing",
+  "moon_config": "/home/thomas/printer_data/config/moonraker.conf",
+  "moon_data": "/home/thomas/printer_data",
+  "moon_socket": "/home/thomas/printer_data/comms/klippy.sock",
+  "origin": "https://github.com/FrankRamm/accel_homing.git",
+  "registration_path": "/home/thomas/printer_data/config/moonraker.conf",
+  "registration_sha256": "07efc843252251ad379b8c7ec9e794c6c3ff423b14996fd79b8346431a7d8025",
+  "version": 2
+}
